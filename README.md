@@ -5,24 +5,17 @@ Your digital reading list - A smart bookmark manager for articles and blogs with
 ## Features
 
 ### Core Functionality
-- ✅ Save articles/blogs to read later with one click
-- ✅ Quick add URLs manually
-- ✅ Context menu integration (right-click to save)
-- ✅ Reading progress tracking
-- ✅ Auto-detection of article content
+- Save articles/blogs to read later with one click
+- Quick add URLs manually
+- Context menu integration (right-click to save)
+- Reading progress tracking
+- Auto-detection of article content
 
 ### Organization
-- 📁 Custom folder organization
-- ⭐ Favorite marking system
-- 🏷️ Status tracking (unread/reading/completed)
-- 🔍 Advanced filtering by folder, status, or favorites
-
-### Self-Improvement Features
-- 📊 Reading statistics (total items, completion percentage)
-- 📈 Daily and weekly reading goals
-- ⏱️ Estimated reading time
-- 📚 Reading streak tracking
-- 🎯 Progress visualization
+- Custom folder organization
+- Favorite marking system
+- Status tracking (unread/reading/completed)
+- Advanced filtering by folder, status, or favorites
 
 ### Data Management
 - 💾 Export/import data (JSON format)
@@ -105,7 +98,15 @@ Feel free to submit issues, feature requests, or pull requests to improve this e
 
 ## License
 
-This project is open source and available under the MIT License.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+This means you are free to:
+- ✅ Use the extension for personal or commercial purposes
+- ✅ Modify and adapt the code
+- ✅ Distribute copies
+- ✅ Include in your own projects
+
+Just keep the copyright notice and license text!
 
 ---
 
