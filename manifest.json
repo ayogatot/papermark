@@ -1,0 +1,41 @@
+{
+    "manifest_version": 3,
+    "name": "Read Manager",
+    "version": "1.0.0",
+    "description": "Smart bookmark manager for articles and blogs with reading progress tracking",
+    "permissions": [
+      "activeTab",
+      "storage",
+      "contextMenus",
+      "tabs"
+    ],
+    "host_permissions": [
+      "http://*/*",
+      "https://*/*"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "content_scripts": [
+      {
+        "matches": ["<all_urls>"],
+        "js": ["content.js"],
+        "run_at": "document_end"
+      }
+    ],
+    "action": {
+      "default_popup": "popup.html",
+      "default_title": "Read Manager",
+      "default_icon": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+      }
+    },
+    "options_page": "options.html",
+    "icons": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
