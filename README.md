@@ -18,10 +18,10 @@ Your digital reading list - A smart bookmark manager for articles and blogs with
 - Advanced filtering by folder, status, or favorites
 
 ### Data Management
-- 💾 Export/import data (JSON format)
-- 🔄 Cloud sync ready (using Chrome storage)
-- 🗑️ Bulk operations (clear completed, clear all)
-- ⚙️ Customizable settings
+- Export/import data (JSON format)
+- Cloud sync ready (using Chrome storage)
+- Bulk operations (clear completed, clear all)
+- Customizable settings
 
 ## Installation
 
@@ -101,10 +101,10 @@ Feel free to submit issues, feature requests, or pull requests to improve this e
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 This means you are free to:
-- ✅ Use the extension for personal or commercial purposes
-- ✅ Modify and adapt the code
-- ✅ Distribute copies
-- ✅ Include in your own projects
+- Use the extension for personal or commercial purposes
+- Modify and adapt the code
+- Distribute copies
+- Include in your own projects
 
 Just keep the copyright notice and license text!
 
