@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Read Manager - Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Read Manager Settings</h1>
+    
+    <section>
+      <h2>General Settings</h2>
+      <div class="setting">
+        <label>
+          <input type="checkbox" id="show-floating-button" checked>
+          Show floating button on web pages
+        </label>
+      </div>
+      <div class="setting">
+        <label>
+          <input type="checkbox" id="show-notifications">
+          Show notifications when saving
+        </label>
+      </div>
+      <div class="setting">
+        <label>
+          Default folder for new items:
+          <select id="default-folder">
+            <option value="General">General</option>
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+            <option value="Learning">Learning</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>Reading Goals</h2>
+      <div class="setting">
+        <label>
+          Daily reading goal (articles):
+          <input type="number" id="daily-goal" min="1" max="50" value="5">
+        </label>
+      </div>
+      <div class="setting">
+        <label>
+          Weekly reading goal (articles):
+          <input type="number" id="weekly-goal" min="1" max="100" value="25">
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>Folder Management</h2>
+      <div class="folders-list" id="folders-list">
+        <!-- Folders will be dynamically added here -->
+      </div>
+      <div class="add-folder">
+        <input type="text" id="new-folder-name" placeholder="New folder name...">
+        <button id="add-folder">Add Folder</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Data Management</h2>
+      <div class="setting">
+        <button id="export-data" class="btn-secondary">Export Data</button>
+        <button id="import-data" class="btn-secondary">Import Data</button>
+        <input type="file" id="import-file" accept=".json" style="display: none;">
+      </div>
+      <div class="setting">
+        <button id="clear-completed" class="btn-danger">Clear Completed Items</button>
+        <button id="clear-all" class="btn-danger">Clear All Data</button>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="save-settings" class="btn-primary">Save Settings</button>
+      <span id="save-status"></span>
+    </div>
+
+   
+  </div>
+  
+  <div class="footer-credit">
+    <div>Created by <a href="https://github.com/ayogatot" target="_blank" rel="noopener">@ayogatot</a></div>
+    <div class="footer-support">
+      <span class="support-text">Enjoying this extension?</span>
+      <a href="https://ko-fi.com/ayogatot" target="_blank" rel="noopener" class="donate-btn">
+        ☕ Buy me a coffee
+      </a>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
