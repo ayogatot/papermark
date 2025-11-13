@@ -2,11 +2,11 @@
 
 chrome.runtime.onInstalled.addListener(() => {
     // Create context menu
-    chrome.contextMenus.create({
-      id: 'save-to-read-manager',
-      title: 'Save to Read Manager',
-      contexts: ['page', 'link']
-    });
+  chrome.contextMenus.create({
+    id: 'save-to-papermark',
+    title: 'Save to Papermark',
+    contexts: ['page', 'link']
+  });
     
     // Set default folders
     chrome.storage.local.get(['folders'], (result) => {
@@ -19,7 +19,7 @@ chrome.runtime.onInstalled.addListener(() => {
   });
   
   chrome.contextMenus.onClicked.addListener((info, tab) => {
-    if (info.menuItemId === 'save-to-read-manager') {
+    if (info.menuItemId === 'save-to-papermark') {
       savePage(tab);
     }
   });

@@ -1,6 +1,6 @@
-# 📚 Read Manager - Chrome Extension
+# ✍️ Papermark - Chrome Extension
 
-A smart bookmark manager for articles and blogs with reading progress tracking and self-improvement features.
+Your digital reading list - A smart bookmark manager for articles and blogs with reading progress tracking and organization features.
 
 ## Features
 
@@ -36,13 +36,13 @@ A smart bookmark manager for articles and blogs with reading progress tracking a
 2. Open Chrome and go to `chrome://extensions/`
 3. Enable "Developer mode" in the top right
 4. Click "Load unpacked" and select the extension folder
-5. The Read Manager icon will appear in your toolbar
+5. The Papermark icon will appear in your toolbar
 
 ## Usage
 
 ### Saving Articles
 - **Click the extension icon** and hit "Save Current Page"
-- **Right-click** on any page and select "Save to Read Manager"
+- **Right-click** on any page and select "Save to Papermark"
 - **Manually add URLs** in the popup
 
 ### Organizing
@@ -86,7 +86,7 @@ All data is stored locally in your Chrome browser using the `chrome.storage.loca
 
 ## Support This Project
 
-Read Manager is completely **free and open-source**. If you find it helpful and want to support continued development, consider:
+Papermark is completely **free and open-source**. If you find it helpful and want to support continued development, consider:
 
 ### ☕ Buy Me a Coffee
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Development-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/E1E21OBWTI)

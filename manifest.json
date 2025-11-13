@@ -1,8 +1,8 @@
 {
     "manifest_version": 3,
-    "name": "Read Manager",
+    "name": "Papermark",
     "version": "1.0.0",
-    "description": "Smart bookmark manager for articles and blogs with reading progress tracking",
+    "description": "Your digital reading list - Smart bookmark manager for articles with progress tracking",
     "permissions": [
       "activeTab",
       "storage",
@@ -25,7 +25,7 @@
     ],
     "action": {
       "default_popup": "popup.html",
-      "default_title": "Read Manager",
+      "default_title": "Papermark",
       "default_icon": {
         "16": "icons/icon16.png",
         "48": "icons/icon48.png",

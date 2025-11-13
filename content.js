@@ -95,7 +95,7 @@ async function createFloatingButton() {
   }
 
   // Check if button already exists
-  if (document.getElementById('read-manager-float-btn')) {
+  if (document.getElementById('papermark-float-btn')) {
     return;
   }
 
@@ -114,7 +114,7 @@ async function createFloatingButton() {
 
   // Create container
   const container = document.createElement('div');
-  container.id = 'read-manager-float-container';
+  container.id = 'papermark-float-container';
   container.style.cssText = `
     position: fixed;
     bottom: 20px;
@@ -125,9 +125,9 @@ async function createFloatingButton() {
 
   // Create button
   const button = document.createElement('div');
-  button.id = 'read-manager-float-btn';
-  button.innerHTML = '📚';
-  button.title = 'Read Manager';
+  button.id = 'papermark-float-btn';
+  button.innerHTML = '✍️';
+  button.title = 'Papermark';
   button.style.cssText = `
     width: 50px;
     height: 50px;
@@ -145,7 +145,7 @@ async function createFloatingButton() {
 
   // Create popup menu
   const popup = document.createElement('div');
-  popup.id = 'read-manager-popup';
+  popup.id = 'papermark-popup';
   popup.style.cssText = `
     position: absolute;
     bottom: 60px;
@@ -278,7 +278,7 @@ if (document.readyState === 'loading') {
 chrome.storage.onChanged.addListener((changes, namespace) => {
   if (namespace === 'local' && changes.settings) {
     const newSettings = changes.settings.newValue;
-    const container = document.getElementById('read-manager-float-container');
+    const container = document.getElementById('papermark-float-container');
     
     if (newSettings && newSettings.showFloatingButton !== undefined) {
       if (newSettings.showFloatingButton) {
