@@ -1,0 +1,114 @@
+# 📚 Read Manager - Chrome Extension
+
+A smart bookmark manager for articles and blogs with reading progress tracking and self-improvement features.
+
+## Features
+
+### Core Functionality
+- ✅ Save articles/blogs to read later with one click
+- ✅ Quick add URLs manually
+- ✅ Context menu integration (right-click to save)
+- ✅ Reading progress tracking
+- ✅ Auto-detection of article content
+
+### Organization
+- 📁 Custom folder organization
+- ⭐ Favorite marking system
+- 🏷️ Status tracking (unread/reading/completed)
+- 🔍 Advanced filtering by folder, status, or favorites
+
+### Self-Improvement Features
+- 📊 Reading statistics (total items, completion percentage)
+- 📈 Daily and weekly reading goals
+- ⏱️ Estimated reading time
+- 📚 Reading streak tracking
+- 🎯 Progress visualization
+
+### Data Management
+- 💾 Export/import data (JSON format)
+- 🔄 Cloud sync ready (using Chrome storage)
+- 🗑️ Bulk operations (clear completed, clear all)
+- ⚙️ Customizable settings
+
+## Installation
+
+1. Download or clone this repository
+2. Open Chrome and go to `chrome://extensions/`
+3. Enable "Developer mode" in the top right
+4. Click "Load unpacked" and select the extension folder
+5. The Read Manager icon will appear in your toolbar
+
+## Usage
+
+### Saving Articles
+- **Click the extension icon** and hit "Save Current Page"
+- **Right-click** on any page and select "Save to Read Manager"
+- **Manually add URLs** in the popup
+
+### Organizing
+- Create custom folders in the Options page
+- Mark items as favorites with the star icon
+- Change status by clicking on items
+- Filter by folder, status, or favorites
+
+### Tracking Progress
+- Reading progress is automatically tracked
+- Articles marked as "reading" when opened
+- Progress bar shows completion percentage
+- Statistics update in real-time
+
+## Options & Settings
+
+Access the options page by:
+- Right-clicking the extension icon → "Options"
+- Going to `chrome://extensions/` and clicking "Details" → "Extension options"
+
+### Available Settings
+- Auto-mark as reading when opened
+- Show notifications when saving
+- Default folder for new items
+- Daily/weekly reading goals
+- Custom folder management
+- Data export/import
+
+## Keyboard Shortcuts
+
+You can set up custom keyboard shortcuts for:
+- Save current page
+- Open extension popup
+- Quick add URL
+
+Go to `chrome://extensions/shortcuts` to configure.
+
+## Data Privacy
+
+All data is stored locally in your Chrome browser using the `chrome.storage.local` API. No data is sent to external servers unless you manually export it.
+
+## Support This Project
+
+Read Manager is completely **free and open-source**. If you find it helpful and want to support continued development, consider:
+
+### ☕ Buy Me a Coffee
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Development-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/E1E21OBWTI)
+
+Your support helps keep this project alive and improving! Every coffee fuels new features and bug fixes.
+
+### ⭐ Star on GitHub
+If you like this project, give it a star! It helps others discover it.
+
+### 🐛 Report Issues
+Found a bug? Have a feature request? Open an issue on GitHub!
+
+## Contributing
+
+Feel free to submit issues, feature requests, or pull requests to improve this extension.
+
+## License
+
+This project is open source and available under the MIT License.
+
+---
+
+**Happy Reading!** 📖✨
+
+Created with ❤️ by [@ayogatot](https://github.com/ayogatot)
