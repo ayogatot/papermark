@@ -1,6 +1,11 @@
-# ✍️ Papermark - Chrome Extension
-
-Your digital reading list - A smart bookmark manager for articles and blogs with reading progress tracking and organization features.
+<div align="center">
+  <img src="icons/icon128.png" alt="Papermark Logo" width="100" />
+  <h1>Papermark</h1>
+  <p>Your digital reading list - A smart bookmark manager for articles and blogs with reading progress tracking and organization features.</p>
+  <a href="https://chromewebstore.google.com/detail/pjlbjnpgkhepfklihcohpppjldpgihdn">
+    <img src="https://img.shields.io/badge/Chrome_Web_Store-Available-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Available in the Chrome Web Store" />
+  </a>
+</div>
 
 ## Features
 
